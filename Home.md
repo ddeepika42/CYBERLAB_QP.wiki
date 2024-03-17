@@ -52,6 +52,7 @@ DDOS Attack is performed
 ## 2. Use Splunk to answer the following questions:
 ### a. Capture these above attacks using Splunk in an active or passive method. (10 Marks)
 
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/a11334b3-482f-42ee-8465-92f17cde4169)
 
 ### b. Identify and Analyse the Indicator of Compromise for the attack. (5 Marks)
 
