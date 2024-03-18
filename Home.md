@@ -105,6 +105,21 @@ Change the .cap file to .pcap file to run in wireshark
 
 ![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/d3a93441-2716-49bb-8406-6d7868fe2c73)
 
+## (b) Analyse the decrypted traffic using tools to identify the malicious/suspicious activity recorded in the WLAN. [4 Marks]
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/24b8161a-4076-4dae-b5bd-ed12b3154b3b)
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/aff772f9-f540-4d0d-85df-0f1827e605a6)
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/612fcac2-727b-469b-930c-e82696db7dde)
+
+-On Analyzing the pcap file, we can observe that Voip call is made through Skinny Protocol and all details regarding the call are available in this pcap.
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/7fab5fcf-f814-451e-bb3f-3cc1598cb141)
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/80af53d5-8159-4009-becf-7e07936ecd24)
+
+
 
 
 
