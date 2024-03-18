@@ -3,24 +3,26 @@
 ### a. Use ARP packets to perform the DNS spoofing attack. Whatever the website the user types, it should navigate to http://testphp.vulnweb.com/login.php as a part of the attack.
 
 ```victim```
-
-![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/e1833061-afd9-46f7-a107-a0d54f4c52f0)
-
-![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/70bac4d0-3157-4115-a32f-f865dca42557)
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/91fb2483-8c1e-4a67-a95f-15040231d430)
 
 Kali default gateway
 
-![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/2f745685-e631-4925-9b3c-85657e52a665)
-
 Arp Spoof Started
 
-![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/5bf90c38-18b1-4bed-b861-e91ae2b55725)
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/afa514e2-55c6-4d97-830b-00b24d11dd74)
 
-![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/caaffb1b-9ccd-4cd7-9167-ac67c3a4adf0)
+```arp -a```
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/60f48dbb-74b5-4506-8700-20a0da8810f7)
+
+```spoofhost.txt```
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/5b88fc3d-f8a6-4b2b-9d6a-360b633f6147)
 
 Dns Spoof Host
 
-![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/eeb32b67-08a5-431f-8c68-21933fccec97)
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/9f565039-b3a8-4e71-84fb-8b55bc4e5aac)
+
 
 ### b. Use ICMP Packets to perform only DDOS attacks over the victim.
 
