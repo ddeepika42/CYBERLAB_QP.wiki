@@ -3,6 +3,7 @@
 ### a. Use ARP packets to perform the DNS spoofing attack. Whatever the website the user types, it should navigate to http://testphp.vulnweb.com/login.php as a part of the attack.
 
 ```victim```
+ww
 ![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/91fb2483-8c1e-4a67-a95f-15040231d430)
 
 Kali default gateway
@@ -22,6 +23,8 @@ Arp Spoof Started
 Dns Spoof Host
 
 ![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/9f565039-b3a8-4e71-84fb-8b55bc4e5aac)
+
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/1f524bb6-e4a9-489f-aaf7-4fe91c0cfe50)
 
 
 ### b. Use ICMP Packets to perform only DDOS attacks over the victim.
@@ -48,6 +51,7 @@ if __name__ == "__main__":
     main()
 ```
 
+![image](https://github.com/ddeepika42/CYBERLAB_QP/assets/59677495/62d4e097-6b63-4526-933d-4b1b3eb8323c)
 
 DDOS Attack is performed
 
